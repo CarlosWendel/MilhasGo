@@ -1,0 +1,479 @@
+[
+  {
+    "userId": 15,
+    "saldo": 0,
+    "milhas": 50,
+    "transacoes": [
+      {
+        "tipo": "compra",
+        "valor": 1000,
+        "milhasGastas": 0,
+        "data": "2025-11-30T21:38:49.365Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 1000,
+        "milhasGanhas": 50,
+        "data": "2025-11-30T21:38:35.377Z"
+      }
+    ]
+  },
+  {
+    "userId": 13,
+    "saldo": 0,
+    "milhas": 0,
+    "transacoes": []
+  },
+  {
+    "userId": 12,
+    "saldo": 10,
+    "milhas": 0,
+    "transacoes": [
+      {
+        "tipo": "compra",
+        "valor": 190,
+        "milhasGastas": 10,
+        "data": "2025-11-30T02:04:06.075Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-30T02:03:52.362Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-30T01:52:10.310Z"
+      }
+    ]
+  },
+  {
+    "userId": 4,
+    "saldo": 4900,
+    "milhas": 150,
+    "transacoes": [
+      {
+        "tipo": "compra",
+        "valor": 100,
+        "milhasGastas": 100,
+        "data": "2025-11-29T19:15:45.797Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 5000,
+        "milhasGanhas": 250,
+        "data": "2025-11-29T19:15:25.334Z"
+      }
+    ]
+  },
+  {
+    "userId": 10,
+    "saldo": 100,
+    "milhas": 49,
+    "transacoes": [
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-26T14:16:24.835Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 100,
+        "milhasGastas": 0,
+        "data": "2025-11-25T18:53:07.832Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 100,
+        "milhasGastas": 0,
+        "data": "2025-11-25T18:45:02.872Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 200,
+        "milhasGastas": 0,
+        "data": "2025-11-25T18:36:03.874Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-25T18:34:27.468Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 200,
+        "milhasGastas": 0,
+        "data": "2025-11-25T18:33:10.169Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 200,
+        "milhasGastas": 0,
+        "data": "2025-11-25T18:12:40.036Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 60,
+        "milhasGanhas": 3,
+        "data": "2025-11-25T18:12:22.183Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 100,
+        "milhasGastas": 0,
+        "data": "2025-11-25T18:11:52.056Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 20,
+        "milhasGanhas": 1,
+        "data": "2025-11-25T17:58:23.958Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 200,
+        "milhasGanhas": 10,
+        "data": "2025-11-25T17:54:25.280Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-25T17:54:21.567Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-25T17:54:16.550Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 10,
+        "milhasGanhas": 0,
+        "data": "2025-11-25T17:54:12.369Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-25T17:54:08.589Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 10,
+        "milhasGanhas": 0,
+        "data": "2025-11-24T20:14:49.367Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-24T20:14:42.491Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-24T16:53:54.107Z"
+      }
+    ]
+  },
+  {
+    "userId": 3,
+    "saldo": 2102,
+    "milhas": 20,
+    "transacoes": [
+      {
+        "tipo": "compra",
+        "valor": 200,
+        "milhasGastas": 0,
+        "data": "2025-11-30T01:44:28.345Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-30T01:43:45.933Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 200,
+        "milhasGanhas": 10,
+        "data": "2025-11-30T01:43:26.225Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 150,
+        "milhasGastas": 50,
+        "data": "2025-11-30T01:34:04.970Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-30T01:31:00.839Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 46,
+        "milhasGastas": 0,
+        "data": "2025-11-29T23:49:34.783Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 200,
+        "milhasGastas": 0,
+        "data": "2025-11-29T23:40:19.806Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 1000,
+        "milhasGanhas": 50,
+        "data": "2025-11-29T13:59:35.409Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 200,
+        "milhasGastas": 0,
+        "data": "2025-11-28T23:45:17.868Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 8965,
+        "milhasGastas": 500,
+        "data": "2025-11-28T23:43:40.169Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 1280,
+        "milhasGastas": 0,
+        "data": "2025-11-27T19:51:24.839Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 10000,
+        "milhasGanhas": 500,
+        "data": "2025-11-27T19:45:05.471Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 3750,
+        "milhasGastas": 250,
+        "data": "2025-11-25T23:30:41.333Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 5000,
+        "milhasGanhas": 250,
+        "data": "2025-11-25T23:30:01.839Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 100,
+        "milhasGastas": 0,
+        "data": "2025-11-25T23:27:41.740Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 200,
+        "milhasGastas": 0,
+        "data": "2025-11-25T22:23:33.396Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 52,
+        "milhasGastas": 48,
+        "data": "2025-11-25T21:45:00.101Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 200,
+        "milhasGastas": 0,
+        "data": "2025-11-25T21:38:23.511Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 215,
+        "milhasGanhas": 10,
+        "data": "2025-11-25T21:29:36.339Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 215,
+        "milhasGanhas": 10,
+        "data": "2025-11-22T18:01:38.365Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 175,
+        "milhasGanhas": 8,
+        "data": "2025-11-22T17:55:37.936Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 150,
+        "milhasGanhas": 7,
+        "data": "2025-11-22T17:19:29.215Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 15,
+        "milhasGanhas": 0,
+        "data": "2025-11-22T14:42:09.435Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 175,
+        "milhasGanhas": 8,
+        "data": "2025-11-22T14:40:43.236Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-22T14:37:20.580Z"
+      }
+    ]
+  },
+  {
+    "userId": 1,
+    "saldo": 4215,
+    "milhas": 0,
+    "transacoes": [
+      {
+        "tipo": "compra",
+        "valor": 150,
+        "milhasGastas": 50,
+        "data": "2025-11-30T00:09:22.098Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 1000,
+        "milhasGanhas": 50,
+        "data": "2025-11-30T00:09:06.307Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 32,
+        "milhasGastas": 168,
+        "data": "2025-11-29T23:51:52.772Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 1000,
+        "milhasGanhas": 50,
+        "data": "2025-11-29T23:51:16.026Z"
+      },
+      {
+        "tipo": "compra",
+        "valor": 87,
+        "milhasGastas": 13,
+        "data": "2025-11-26T19:01:02.426Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 317,
+        "milhasGanhas": 15,
+        "data": "2025-11-22T14:33:12.427Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 157,
+        "milhasGanhas": 7,
+        "data": "2025-11-22T14:29:43.465Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 120,
+        "milhasGanhas": 6,
+        "data": "2025-11-22T14:25:33.856Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-22T13:35:43.873Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": {
+          "valor": 200,
+          "milhas": 20
+        },
+        "milhasGanhas": null,
+        "data": "2025-11-22T13:41:32.214Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 200,
+        "milhasGanhas": 10,
+        "data": "2025-11-22T14:02:31.223Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 200,
+        "milhasGanhas": 10,
+        "data": "2025-11-22T14:02:34.946Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 200,
+        "milhasGanhas": 10,
+        "data": "2025-11-22T14:05:06.458Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 200,
+        "milhasGanhas": 10,
+        "data": "2025-11-22T14:05:13.145Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-22T14:07:27.289Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 100,
+        "milhasGanhas": 5,
+        "data": "2025-11-22T14:10:51.139Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 300,
+        "milhasGanhas": 15,
+        "data": "2025-11-22T14:12:13.258Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 300,
+        "milhasGanhas": 15,
+        "data": "2025-11-22T14:12:23.721Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 150,
+        "milhasGanhas": 7,
+        "data": "2025-11-22T14:13:59.679Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 175,
+        "milhasGanhas": 8,
+        "data": "2025-11-22T14:18:57.525Z"
+      },
+      {
+        "tipo": "depósito",
+        "valor": 165,
+        "milhasGanhas": 8,
+        "data": "2025-11-22T14:20:32.423Z"
+      }
+    ]
+  }
+]

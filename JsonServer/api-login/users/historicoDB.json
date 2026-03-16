@@ -1,0 +1,752 @@
+[
+  {
+    "id": "1764015328183",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764015294828",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 1,
+        "data": "2025-11-24T20:14:54.828Z"
+      }
+    ],
+    "totalDinheiro": 100,
+    "totalMilhas": 0,
+    "data": "2025-11-24T20:15:28.183Z"
+  },
+  {
+    "id": "1764015585440",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764015578991",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 2,
+        "data": "2025-11-24T20:19:38.991Z"
+      }
+    ],
+    "totalDinheiro": 200,
+    "totalMilhas": 0,
+    "data": "2025-11-24T20:19:45.440Z"
+  },
+  {
+    "id": "1764082254663",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764015918955",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 1,
+        "data": "2025-11-24T20:25:18.955Z"
+      }
+    ],
+    "totalDinheiro": 100,
+    "totalMilhas": 0,
+    "data": "2025-11-25T14:50:54.663Z"
+  },
+  {
+    "id": "1764082260760",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764015918955",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 1,
+        "data": "2025-11-24T20:25:18.955Z"
+      }
+    ],
+    "totalDinheiro": 100,
+    "totalMilhas": 0,
+    "data": "2025-11-25T14:51:00.760Z"
+  },
+  {
+    "id": "1764082262544",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764015918955",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 1,
+        "data": "2025-11-24T20:25:18.955Z"
+      }
+    ],
+    "totalDinheiro": 100,
+    "totalMilhas": 0,
+    "data": "2025-11-25T14:51:02.544Z"
+  },
+  {
+    "id": "1764082262809",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764015918955",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 1,
+        "data": "2025-11-24T20:25:18.955Z"
+      }
+    ],
+    "totalDinheiro": 100,
+    "totalMilhas": 0,
+    "data": "2025-11-25T14:51:02.809Z"
+  },
+  {
+    "id": "1764093511263",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764082669465",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 4,
+        "data": "2025-11-25T14:57:49.465Z"
+      }
+    ],
+    "totalDinheiro": 400,
+    "totalMilhas": 0,
+    "data": "2025-11-25T17:58:31.263Z"
+  },
+  {
+    "id": "1764093572249",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764093526433",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 2,
+        "data": "2025-11-25T17:58:46.433Z"
+      }
+    ],
+    "totalDinheiro": 200,
+    "totalMilhas": 0,
+    "data": "2025-11-25T17:59:32.249Z"
+  },
+  {
+    "id": "1764093787804",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764093780574",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 2,
+        "data": "2025-11-25T18:03:00.574Z"
+      }
+    ],
+    "totalDinheiro": 200,
+    "totalMilhas": 0,
+    "data": "2025-11-25T18:03:07.804Z"
+  },
+  {
+    "id": "1764094046963",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764094040675",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 1,
+        "data": "2025-11-25T18:07:20.675Z"
+      }
+    ],
+    "totalDinheiro": 100,
+    "totalMilhas": 0,
+    "data": "2025-11-25T18:07:26.963Z"
+  },
+  {
+    "id": "1764094312056",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764094306005",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 1,
+        "data": "2025-11-25T18:11:46.005Z"
+      }
+    ],
+    "totalDinheiro": 100,
+    "totalMilhas": 0,
+    "data": "2025-11-25T18:11:52.057Z"
+  },
+  {
+    "id": "1764094360037",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764094352046",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 2,
+        "data": "2025-11-25T18:12:32.046Z"
+      }
+    ],
+    "totalDinheiro": 200,
+    "totalMilhas": 0,
+    "data": "2025-11-25T18:12:40.037Z"
+  },
+  {
+    "id": "1764095590170",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764095559720",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 2,
+        "data": "2025-11-25T18:32:39.720Z"
+      }
+    ],
+    "totalDinheiro": 200,
+    "totalMilhas": 0,
+    "data": "2025-11-25T18:33:10.170Z"
+  },
+  {
+    "id": "1764095763876",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764095752247",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 2,
+        "data": "2025-11-25T18:35:52.247Z"
+      }
+    ],
+    "totalDinheiro": 200,
+    "totalMilhas": 0,
+    "data": "2025-11-25T18:36:03.876Z"
+  },
+  {
+    "id": "1764096302873",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764096245649",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 1,
+        "data": "2025-11-25T18:44:05.649Z"
+      }
+    ],
+    "totalDinheiro": 100,
+    "totalMilhas": 0,
+    "data": "2025-11-25T18:45:02.873Z"
+  },
+  {
+    "id": "1764096787833",
+    "userId": 10,
+    "itens": [
+      {
+        "id": "1764096435380",
+        "userId": 10,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 1,
+        "data": "2025-11-25T18:47:15.380Z"
+      }
+    ],
+    "totalDinheiro": 100,
+    "totalMilhas": 0,
+    "data": "2025-11-25T18:53:07.833Z"
+  },
+  {
+    "id": "1764106703512",
+    "userId": 3,
+    "itens": [
+      {
+        "id": "1764106671470",
+        "userId": 3,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio pomba 2",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 2,
+        "data": "2025-11-25T21:37:51.470Z"
+      }
+    ],
+    "totalDinheiro": 200,
+    "totalMilhas": 0,
+    "data": "2025-11-25T21:38:23.512Z"
+  },
+  {
+    "id": "1764107100102",
+    "userId": 3,
+    "itens": [
+      {
+        "id": "1764106986745",
+        "userId": 3,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio pomba 2",
+        "destino": "Copacabana ",
+        "precoTotal": 100,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 100,
+        "quantidade": 1,
+        "data": "2025-11-25T21:43:06.745Z"
+      }
+    ],
+    "totalDinheiro": 52,
+    "totalMilhas": 48,
+    "data": "2025-11-25T21:45:00.102Z"
+  },
+  {
+    "id": "1764109413396",
+    "userId": 3,
+    "itens": [
+      {
+        "id": "1764108808602",
+        "userId": 3,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio pomba 2",
+        "destino": "Copacabana ",
+        "preco": 100,
+        "milhasNecessarias": 150,
+        "precoTotal": 100,
+        "pagoMilhas": 150,
+        "pagoDinheiro": 100,
+        "quantidade": 2,
+        "data": "2025-11-25T22:13:28.602Z"
+      }
+    ],
+    "totalDinheiro": 200,
+    "totalMilhas": 0,
+    "data": "2025-11-25T22:23:33.396Z"
+  },
+  {
+    "id": "1764113261741",
+    "userId": 3,
+    "itens": [
+      {
+        "id": "1764113254849",
+        "userId": 3,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio pomba 3",
+        "destino": "Copacabana ",
+        "preco": 100,
+        "milhasNecessarias": 150,
+        "precoTotal": 100,
+        "pagoMilhas": 150,
+        "pagoDinheiro": 100,
+        "quantidade": 1,
+        "data": "2025-11-25T23:27:34.849Z"
+      }
+    ],
+    "totalDinheiro": 100,
+    "totalMilhas": 0,
+    "data": "2025-11-25T23:27:41.741Z"
+  },
+  {
+    "id": "1764113441334",
+    "userId": 3,
+    "itens": [
+      {
+        "id": "1764113385888",
+        "userId": 3,
+        "pacoteId": "1764113375275",
+        "titulo": "capitólio ",
+        "destino": "Capitólio ",
+        "preco": 4000,
+        "milhasNecessarias": 5000,
+        "precoTotal": 4000,
+        "pagoMilhas": 5000,
+        "pagoDinheiro": 4000,
+        "quantidade": 1,
+        "data": "2025-11-25T23:29:45.888Z"
+      }
+    ],
+    "totalDinheiro": 3750,
+    "totalMilhas": 250,
+    "data": "2025-11-25T23:30:41.334Z"
+  },
+  {
+    "id": "1764183662428",
+    "userId": 1,
+    "itens": [
+      {
+        "id": "1764183637943",
+        "userId": 1,
+        "pacoteId": "1763755861040",
+        "titulo": "Rio pomba 3",
+        "destino": "Copacabana ",
+        "preco": 100,
+        "milhasNecessarias": 150,
+        "precoTotal": 100,
+        "pagoMilhas": 150,
+        "pagoDinheiro": 100,
+        "quantidade": 1,
+        "data": "2025-11-26T19:00:37.943Z"
+      }
+    ],
+    "totalDinheiro": 87,
+    "totalMilhas": 13,
+    "data": "2025-11-26T19:01:02.428Z"
+  },
+  {
+    "id": "1764273084839",
+    "userId": 3,
+    "itens": [
+      {
+        "id": "1764273074973",
+        "userId": 3,
+        "pacoteId": "externo_6006_2025-11-27_GRU_MIA",
+        "titulo": "Gol - G36006",
+        "destino": "Miami International Airport",
+        "preco": 1280,
+        "milhasNecessarias": 128,
+        "precoTotal": 1280,
+        "pagoMilhas": 0,
+        "pagoDinheiro": 1280,
+        "quantidade": 1,
+        "data": "2025-11-27T19:51:14.973Z"
+      }
+    ],
+    "totalDinheiro": 1280,
+    "totalMilhas": 0,
+    "data": "2025-11-27T19:51:24.839Z"
+  },
+  {
+    "id": "1764373420169",
+    "userId": 3,
+    "itens": [
+      {
+        "id": "1764373389619",
+        "userId": 3,
+        "pacoteId": "1764358996209",
+        "titulo": "Paris ",
+        "destino": "Paris",
+        "preco": "9465",
+        "milhasNecessarias": "499",
+        "precoTotal": "9465",
+        "pagoMilhas": 0,
+        "pagoDinheiro": "9465",
+        "quantidade": 1,
+        "data": "2025-11-28T23:43:09.619Z"
+      }
+    ],
+    "totalDinheiro": 8965,
+    "totalMilhas": 500,
+    "data": "2025-11-28T23:43:40.169Z"
+  },
+  {
+    "id": "1764373517868",
+    "userId": 3,
+    "itens": [
+      {
+        "id": "1764373510577",
+        "userId": 3,
+        "pacoteId": "1764371065773",
+        "titulo": "Praia ",
+        "destino": "Rio de janeiro ",
+        "preco": "200",
+        "milhasNecessarias": "150",
+        "precoTotal": "200",
+        "pagoMilhas": 0,
+        "pagoDinheiro": "200",
+        "quantidade": 1,
+        "data": "2025-11-28T23:45:10.577Z"
+      }
+    ],
+    "totalDinheiro": 200,
+    "totalMilhas": 0,
+    "data": "2025-11-28T23:45:17.868Z"
+  },
+  {
+    "id": "1764443745798",
+    "userId": 4,
+    "itens": [
+      {
+        "id": "1764443729432",
+        "userId": 4,
+        "pacoteId": "1764371065773",
+        "titulo": "Praia ",
+        "destino": "Rio de janeiro ",
+        "preco": "200",
+        "milhasNecessarias": "150",
+        "precoTotal": "200",
+        "pagoMilhas": 0,
+        "pagoDinheiro": "200",
+        "quantidade": 1,
+        "data": "2025-11-29T19:15:29.432Z"
+      }
+    ],
+    "totalDinheiro": 100,
+    "totalMilhas": 100,
+    "data": "2025-11-29T19:15:45.798Z"
+  },
+  {
+    "id": "1764459619807",
+    "userId": 3,
+    "itens": [
+      {
+        "id": "1764459615263",
+        "userId": 3,
+        "pacoteId": "1764371065773",
+        "titulo": "Praia ",
+        "destino": "Rio de janeiro ",
+        "preco": "200",
+        "milhasNecessarias": "150",
+        "precoTotal": "200",
+        "pagoMilhas": 0,
+        "pagoDinheiro": "200",
+        "quantidade": 1,
+        "data": "2025-11-29T23:40:15.263Z"
+      }
+    ],
+    "totalDinheiro": 200,
+    "totalMilhas": 0,
+    "data": "2025-11-29T23:40:19.807Z"
+  },
+  {
+    "id": "1764460174784",
+    "userId": 3,
+    "itens": [
+      {
+        "id": "1764460167776",
+        "userId": 3,
+        "pacoteId": "1764423432602",
+        "titulo": "Hsh",
+        "destino": "Sh",
+        "preco": "46",
+        "milhasNecessarias": "49",
+        "precoTotal": "46",
+        "pagoMilhas": 0,
+        "pagoDinheiro": "46",
+        "quantidade": 1,
+        "data": "2025-11-29T23:49:27.776Z"
+      }
+    ],
+    "totalDinheiro": 46,
+    "totalMilhas": 0,
+    "data": "2025-11-29T23:49:34.784Z"
+  },
+  {
+    "id": "1764460312772",
+    "userId": 1,
+    "itens": [
+      {
+        "id": "1764460300491",
+        "userId": 1,
+        "pacoteId": "1764371065773",
+        "titulo": "Praia ",
+        "destino": "Rio de janeiro ",
+        "preco": "200",
+        "milhasNecessarias": "150",
+        "precoTotal": "200",
+        "pagoMilhas": 0,
+        "pagoDinheiro": "200",
+        "quantidade": 1,
+        "data": "2025-11-29T23:51:40.491Z"
+      }
+    ],
+    "totalDinheiro": 32,
+    "totalMilhas": 168,
+    "data": "2025-11-29T23:51:52.772Z"
+  },
+  {
+    "id": "1764461362098",
+    "userId": 1,
+    "itens": [
+      {
+        "id": "1764461351266",
+        "userId": 1,
+        "pacoteId": "1764371065773",
+        "titulo": "Praia ",
+        "destino": "Rio de janeiro ",
+        "preco": "200",
+        "milhasNecessarias": "150",
+        "precoTotal": "200",
+        "pagoMilhas": 0,
+        "pagoDinheiro": "200",
+        "quantidade": 1,
+        "data": "2025-11-30T00:09:11.266Z"
+      }
+    ],
+    "totalDinheiro": 150,
+    "totalMilhas": 50,
+    "data": "2025-11-30T00:09:22.098Z"
+  },
+  {
+    "id": "1764466444971",
+    "userId": 3,
+    "itens": [
+      {
+        "id": "1764466431727",
+        "userId": 3,
+        "pacoteId": "1764371065773",
+        "titulo": "Praia ",
+        "destino": "Rio de janeiro ",
+        "preco": "200",
+        "milhasNecessarias": "150",
+        "precoTotal": "200",
+        "pagoMilhas": 0,
+        "pagoDinheiro": 200,
+        "quantidade": 1,
+        "data": "2025-11-30T01:33:51.727Z",
+        "milhasGanhas": 40
+      }
+    ],
+    "totalDinheiro": 150,
+    "totalMilhas": 50,
+    "data": "2025-11-30T01:34:04.971Z"
+  },
+  {
+    "id": "1764467068345",
+    "userId": 3,
+    "itens": [
+      {
+        "id": "1764467062321",
+        "userId": 3,
+        "pacoteId": "1764371065773",
+        "titulo": "Praia ",
+        "destino": "Rio de janeiro ",
+        "preco": "200",
+        "milhasNecessarias": "150",
+        "precoTotal": "200",
+        "pagoMilhas": 0,
+        "pagoDinheiro": 200,
+        "quantidade": 1,
+        "data": "2025-11-30T01:44:22.321Z",
+        "milhasGanhas": 40
+      }
+    ],
+    "totalDinheiro": 200,
+    "totalMilhas": 0,
+    "data": "2025-11-30T01:44:28.345Z"
+  },
+  {
+    "id": "1764468246081",
+    "userId": 12,
+    "itens": [
+      {
+        "id": "1764468235522",
+        "userId": 12,
+        "pacoteId": "1764371065773",
+        "titulo": "Praia ",
+        "destino": "Rio de janeiro ",
+        "preco": "200",
+        "milhasNecessarias": "150",
+        "precoTotal": "200",
+        "pagoMilhas": 10,
+        "pagoDinheiro": 190,
+        "quantidade": 1,
+        "data": "2025-11-30T02:03:55.522Z",
+        "milhasGanhas": 38
+      }
+    ],
+    "totalDinheiro": 190,
+    "totalMilhas": 10,
+    "data": "2025-11-30T02:04:06.081Z"
+  },
+  {
+    "id": "1764538729366",
+    "userId": 15,
+    "itens": [
+      {
+        "id": "1764538721664",
+        "userId": 15,
+        "pacoteId": "1764538679608",
+        "titulo": "Copa do mundo ",
+        "destino": "Los Angeles ",
+        "preco": "1000",
+        "milhasNecessarias": "15000",
+        "precoTotal": "1000",
+        "pagoMilhas": 0,
+        "pagoDinheiro": 1000,
+        "quantidade": 1,
+        "data": "2025-11-30T21:38:41.664Z",
+        "milhasGanhas": 200
+      }
+    ],
+    "totalDinheiro": 1000,
+    "totalMilhas": 0,
+    "data": "2025-11-30T21:38:49.366Z"
+  }
+]

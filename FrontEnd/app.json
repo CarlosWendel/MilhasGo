@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "MilhasGo",
+    "slug": "MilhasGo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "permissions": ["INTERNET"]
+    },
+    "icon": "./assets/slogan.png"
+  }
+}

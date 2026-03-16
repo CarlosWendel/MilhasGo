@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "nome": "Carlos Wendel",
+    "email": "wendel",
+    "celular": "11999999999",
+    "dataNascimento": "1990-01-01",
+    "cpf": "12345678900",
+    "senha": "$2b$10$B9KjRw5hQXBq19DTw2LDcuhijJarB1tXvxNJrt09CAckCKvqCF/f.",
+    "tipo": "cliente"
+  },
+  {
+    "id": 2,
+    "nome": "Caio",
+    "email": "caio@mail.com",
+    "celular": "31999999999",
+    "dataNascimento": "01/01/1990",
+    "cpf": "123.456.789-00",
+    "senha": "$2b$10$nwlmNxer2q48UULXG1fP5.LDkDEsWumrOH8Lt7eCeuyDhcV5trTYG",
+    "tipo": "cliente"
+  },
+  {
+    "id": 3,
+    "nome": "Pedro",
+    "email": "pedro",
+    "celular": "94879494",
+    "dataNascimento": "17/10/2025",
+    "cpf": "94979798",
+    "senha": "$2b$10$qa7fEM13LZTixsXFYFB0LecKbp2weQsbgbneBCoHSfSLaHFR48SmG",
+    "tipo": "admin"
+  },
+  {
+    "id": 4,
+    "nome": "Amanda",
+    "email": "amanda",
+    "celular": "125487",
+    "dataNascimento": "Vavs",
+    "cpf": "978788",
+    "senha": "$2b$10$UI3x4JlvSBGhQlpNX3hu1.MAoJTb0VskfO/gsEZP.EKJ10QNN83pC",
+    "tipo": "admin"
+  },
+  {
+    "id": 5,
+    "nome": "ray",
+    "email": "ray",
+    "celular": "4964",
+    "dataNascimento": "Sbbxs",
+    "cpf": "9797464",
+    "senha": "$2b$10$W1mK2wVzs755gOghknRTR.bIrJYXf/.sFdAF5Wy9oRO4IFXqND.iC",
+    "tipo": "cliente"
+  },
+  {
+    "id": 6,
+    "nome": "Jair",
+    "email": "jair",
+    "celular": "9764",
+    "dataNascimento": "Sgshs",
+    "cpf": "9794646",
+    "senha": "$2b$10$btwb.fIMNXa8Uxf9WMqFCePMcyikX5LeBvPR/K.Yp5ltG8PYgANR6",
+    "tipo": "cliente"
+  },
+  {
+    "id": 7,
+    "nome": "amanda",
+    "email": "amanda",
+    "celular": "6465",
+    "dataNascimento": "Dgdgx",
+    "cpf": "56565",
+    "senha": "$2b$10$3ZjnqpWvHagFLBHcnysDk.pOaO17CLeNd519yQJgqUF/1Y3kvGWai",
+    "tipo": "cliente"
+  },
+  {
+    "id": 8,
+    "nome": "jair",
+    "email": "jair",
+    "celular": "6464",
+    "dataNascimento": "Hzvxb",
+    "cpf": "97994",
+    "senha": "$2b$10$uCFk7qYElxXEesCCh/vtV.IQR6x2odiFNZqtY2xnJ5/e9CBxngxem",
+    "tipo": "cliente"
+  },
+  {
+    "id": 9,
+    "nome": "Cris",
+    "email": "cris",
+    "celular": "94949",
+    "dataNascimento": "Sbsbd",
+    "cpf": "795995",
+    "senha": "$2b$10$/voknqK4EVsHZGXLRyrFgOb8lZcMrIls.WjwaPfHUAv4NwrBMNRiW",
+    "tipo": "cliente"
+  },
+  {
+    "id": 10,
+    "nome": "Jeny",
+    "email": "jeny",
+    "celular": "49944",
+    "dataNascimento": "Blz vs",
+    "cpf": "978845",
+    "senha": "$2b$10$QRmLKxdbaSNthisLVsqlqexKkA7r1hYv2cXiClkl.v2ZPwc2qDeM2",
+    "tipo": "admin"
+  },
+  {
+    "id": 11,
+    "nome": "Karine",
+    "email": "karine",
+    "celular": "6464",
+    "dataNascimento": "Jzbbz",
+    "cpf": "97944",
+    "senha": "$2b$10$ZomxCjnCRTgapPd2tP4V3.hdNOMJgaLNWZrVtQqyKcWWHX2vfdVVK",
+    "tipo": "cliente"
+  },
+  {
+    "id": 12,
+    "nome": "Caio",
+    "email": "caio",
+    "celular": "64659",
+    "dataNascimento": "Shs",
+    "cpf": "3646495",
+    "senha": "$2b$10$FWQrJcW0LFnZsquKQi/AS.nVV58R2dwZav9NL1R3ASBmohTWjK/ae",
+    "tipo": "admin"
+  },
+  {
+    "id": 13,
+    "nome": "Jane",
+    "email": "jane",
+    "celular": "6464",
+    "dataNascimento": "1899-12-31",
+    "cpf": "3468698",
+    "senha": "$2b$10$51DTr0kyViWmzti092ojhe2swIrXwN4DiGxbYHQhwEWBFrtzT.heS",
+    "tipo": "cliente"
+  },
+  {
+    "id": 14,
+    "nome": "Alice",
+    "email": "alice",
+    "celular": "6464",
+    "dataNascimento": "30/11/2007",
+    "cpf": "67664",
+    "senha": "$2b$10$yoyCaoslw9zpRUKmuN4To.GO1LRVRquldDogdqCnQ.G2b7tiRPgOO",
+    "tipo": "cliente"
+  },
+  {
+    "id": 15,
+    "nome": "Yasmim",
+    "email": "yasmin",
+    "celular": "646868",
+    "dataNascimento": "30/11/2002",
+    "cpf": "464634",
+    "senha": "$2b$10$DtXHiRg9STl0BsAfXBV39ePKib4RAU8Zd6Ba9P3G/T4B1VlZogCaa",
+    "tipo": "admin"
+  }
+]
